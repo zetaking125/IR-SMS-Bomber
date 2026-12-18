@@ -1,6 +1,6 @@
 # Iranian Sms Bomber
 ```
-pip install -i req.txt
+pip install -r req.txt
 python sms.py
 ```
 ```
